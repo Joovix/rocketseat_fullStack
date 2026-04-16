@@ -28,3 +28,8 @@ body{
   background-color: var(--background-color);
   font: var(--Paragraph-md);
 }
+
+h1 {
+  font: var(--heading1);
+  color: var(--text-color-primary);
+}
