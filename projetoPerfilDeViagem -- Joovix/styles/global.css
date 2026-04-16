@@ -1,5 +1,5 @@
 * {
-  margin: 0;
+  margin:0;
   padding: 0;
   box-sizing: border-box;
 }
@@ -27,6 +27,10 @@ body{
   color: var(--text-color-secondary);
   background-color: var(--background-color);
   font: var(--Paragraph-md);
+}
+
+header{
+    background-color: var(--surface-color);
 }
 
 h1 {
